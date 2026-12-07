@@ -1,6 +1,6 @@
 # Hyeseong Jun
 
-Co-founder and CEO of [Escape](https://web.esc-ape.ca), a social app for discovering events and communities on iOS, Android and the web in 15 languages. I wrote 20,000+ of its 22,000+ commits and I'm now its only engineer.
+Co-founder and CEO of [Escape](https://esc-ape.ca), a social app for discovering events and communities on iOS, Android and the web in 15 languages. I wrote 20,000+ of its 22,000+ commits and I'm now its only engineer.
 
 - **What I build:** a Stripe Connect ticketing marketplace on AWS serverless (90+ Lambda functions, 70,000+ automated tests), and Claude-based AI features that ship only after an LLM-as-judge evaluation.
 - **Open source:** [claude-code-bash-guard](https://github.com/hjun-escape/claude-code-bash-guard), the hook that stops AI agents from changing production through Bash while letting them read it. It has 191 table tests and a mutation harness in which all 50 mutants are killed.
@@ -10,4 +10,4 @@ Co-founder and CEO of [Escape](https://web.esc-ape.ca), a social app for discove
 
 Escape's code lives in private repositories, so most of my activity here shows up as private contributions.
 
-[LinkedIn](https://www.linkedin.com/in/hyeseong-j/) · [Escape](https://web.esc-ape.ca)
+[LinkedIn](https://www.linkedin.com/in/hyeseong-j/) · [Escape](https://esc-ape.ca)
